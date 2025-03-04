@@ -1,5 +1,9 @@
 # Waste Management System Project
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/82c3ee57-2ca0-427e-ac5c-595b60f56c07" alt="Description of the image" width="500" height="300">
+</div>
+
 ## Overview
 
 The Waste Management System Project aims to develop a comprehensive and efficient system for managing waste collection schedules, displaying trash bin locations on a map, sending notifications for filled bins and issues, and collecting and analyzing usage data.
