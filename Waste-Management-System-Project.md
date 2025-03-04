@@ -35,7 +35,7 @@ The Waste Management System Project aims to develop a comprehensive and efficien
 
 [Trello Board Link](https://trello.com/b/ZKfqfWb5/waste-management-system-project)
 
-### Labels (Color-coded)
+## Labels (Color-coded)
 
 * 💻 Development (Blue)
 
@@ -45,6 +45,6 @@ The Waste Management System Project aims to develop a comprehensive and efficien
 
 * 🔒 Security (Red)
 
-### Conclusion
+## Conclusion
 
 The Waste Management System Project aims to enhance waste management efficiency through advanced scheduling, mapping, notification, and data analysis capabilities. This project will provide a comprehensive solution to streamline waste management processes and improve environmental sustainability.
