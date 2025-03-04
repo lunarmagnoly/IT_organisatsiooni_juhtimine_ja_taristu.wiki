@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/ad464a73-2a3e-45bd-836d-4ada500035c6" alt="Description of the image" width="1000" height="600">
+</div>
+
 ## Overview
 
 The Traffic Light Management Project aims to develop software to optimize city traffic flow. The system will:
