@@ -151,4 +151,4 @@
   </tbody>
 </table>
 
-For a comprehensive risk analysis, please refer to our Excel file.
+
