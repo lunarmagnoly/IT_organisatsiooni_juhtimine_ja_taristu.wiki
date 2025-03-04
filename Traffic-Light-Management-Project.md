@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/ad464a73-2a3e-45bd-836d-4ada500035c6" alt="Description of the image" width="1000" height="600">
+  <img src="
+![image](https://github.com/user-attachments/assets/59aaf20f-81c1-484e-afda-ebcf47bc867c)" alt="Description of the image" width="1000" height="600">
 </div>
 
 ## Overview
