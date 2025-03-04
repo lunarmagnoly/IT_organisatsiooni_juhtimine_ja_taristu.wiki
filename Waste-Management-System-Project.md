@@ -5,34 +5,31 @@
 The Waste Management System Project aims to develop a comprehensive and efficient system for managing waste collection schedules, displaying trash bin locations on a map, sending notifications for filled bins and issues, and collecting and analyzing usage data.
 
 ## Project Goals
-Develop a robust system for managing waste collection schedules.
+1. Develop a robust system for managing waste collection schedules.
 
-Implement a feature to display trash bin locations on an interactive map.
+2. Implement a feature to display trash bin locations on an interactive map.
 
-Create a notification system to alert users about filled bins and other issues.
+3. Create a notification system to alert users about filled bins and other issues.
 
-Collect and analyze data on system usage to improve efficiency.
+4. Collect and analyze data on system usage to improve efficiency.
 
 ## Features
 
-Schedule Management: Efficiently manage and update waste collection schedules.
+- **Schedule Management:** Efficiently manage and update waste collection schedules.
 
-Map Integration: Display the locations of trash bins on an interactive map for easy accessibility.
+- **Map Integration:** Display the locations of trash bins on an interactive map for easy accessibility.
 
-Notification System: Send real-time alerts for filled bins, maintenance needs, and other issues.
+- **Notification System:** Send real-time alerts for filled bins, maintenance needs, and other issues.
 
-Data Analysis: Collect and analyze data on system usage, trends, and performance metrics.
+- **Data Analysis:** Collect and analyze data on system usage, trends, and performance metrics.
 
 ## Team Members and Roles
-Project Manager: [Name]
 
-Lead Developer: [Name]
-
-UI/UX Designer: [Name]
-
-Data Analyst: [Name]
-
-QA Engineer: [Name]
+- **Project Manager**: [Name]
+- **Lead Developer**: [Name]
+- **UI/UX Designer**: [Name]
+- **Data Analyst**: [Name]
+- **QA Engineer**: [Name]
 
 ## Task Breakdown
 
