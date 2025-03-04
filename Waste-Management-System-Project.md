@@ -48,15 +48,15 @@ QA Engineer: [Name]
 
 **Checklist:**
 
-Research requirements for the schedule management
+* Research requirements for the schedule management
 
-Develop and test the prototype
+* Develop and test the prototype
 
-Implement and integrate into the system
+* Implement and integrate into the system
 
-Test and fix bugs
+* Test and fix bugs
 
-Final review and deployment
+* Final review and deployment
 
 #### Map Bin Locations 🎨 (Green)
 
@@ -68,15 +68,15 @@ Final review and deployment
 
 **Checklist:**
 
-Identify bin locations
+* Identify bin locations
 
-Design map interface
+* Design map interface
 
-Integrate map with system
+* Integrate map with system
 
-Test map functionality
+* Test map functionality
 
-Final review
+* Final review
 
 #### Send Notifications 💻 (Blue)
 
@@ -88,15 +88,15 @@ Final review
 
 **Checklist:**
 
-Define notification triggers
+* Define notification triggers
 
-Develop notification system
+* Develop notification system
 
-Integrate with main system
+* Integrate with main system
 
-Test notifications
+* Test notifications
 
-Final review
+* Final review
 
 #### Analyze Usage Data ✅ (Yellow)
 
@@ -108,15 +108,15 @@ Final review
 
 **Checklist:**
 
-Set up data collection
+* Set up data collection
 
-Design data analysis module
+* Design data analysis module
 
-Implement data analysis
+* Implement data analysis
 
-Test data accuracy
+* Test data accuracy
 
-Final review
+* Final review
 
 ### In Progress (Tasks in progress)
 
@@ -130,15 +130,15 @@ Final review
 
 **Checklist:**
 
-Develop system architecture
+* Develop system architecture
 
-Integrate with messaging service
+* Integrate with messaging service
 
-Test notifications
+* Test notifications
 
-Optimize performance
+* Optimize performance
 
-Final review
+* Final review
 
 #### Develop Waste Schedule 💻 (Blue)
 
@@ -150,15 +150,15 @@ Final review
 
 **Checklist:**
 
-Define schedule criteria
+* Define schedule criteria
 
-Develop schedule generator
+* Develop schedule generator
 
-Test scheduling
+* Test scheduling
 
-Optimize algorithm
+* Optimize algorithm
 
-Final review
+* Final review
 
 #### Map Bin Integration 🎨 (Green)
 
@@ -170,15 +170,15 @@ Final review
 
 **Checklist:**
 
-Compile bin data
+* Compile bin data
 
-Integrate map API
+* Integrate map API
 
-Test map integration
+* Test map integration
 
-Optimize data rendering
+* Optimize data rendering
 
-Final review
+* Final review
 
 ### Review (Tasks under review)
 
@@ -192,15 +192,15 @@ Final review
 
 **Checklist:**
 
-Review system documentation
+* Review system documentation
 
-Conduct functionality tests
+* Conduct functionality tests
 
-Identify and report issues
+* Identify and report issues
 
-Validate test results
+* Validate test results
 
-Final review
+* Final review
 
 #### Check Map Accuracy ✅ (Yellow)
 
@@ -212,15 +212,15 @@ Final review
 
 **Checklist:**
 
-Verify bin locations
+* Verify bin locations
 
-Check map rendering
+* Check map rendering
 
-Conduct user testing
+* Conduct user testing
 
-Validate results
+* Validate results
 
-Final review
+* Final review
 
 ### Done (Completed tasks)
 
@@ -234,13 +234,13 @@ Final review
 
 **Checklist:**
 
-Identify stakeholder needs
+* Identify stakeholder needs
 
-Document requirements
+* Document requirements
 
-Review with team
+* Review with team
 
-Finalize documentation
+* Finalize documentation
 
 #### Prototype Development 💻 (Blue)
 
@@ -252,15 +252,15 @@ Finalize documentation
 
 **Checklist:**
 
-Create initial design
+* Create initial design
 
-Develop prototype
+* Develop prototype
 
-Test prototype
+* Test prototype
 
-Gather feedback
+* Gather feedback
 
-Finalize prototype
+* Finalize prototype
 
 #### Bug Fixes ✅ (Yellow)
 
@@ -272,15 +272,15 @@ Finalize prototype
 
 **Checklist:**
 
-Identify bugs
+* Identify bugs
 
-Fix issues
+* Fix issues
 
-Test fixes
+* Test fixes
 
-Validate results
+* Validate results
 
-Final review
+* Final review
 
 #### Final Deployment 💻 (Blue)
 
@@ -292,25 +292,25 @@ Final review
 
 **Checklist:**
 
-Prepare deployment plan
+* Prepare deployment plan
 
-Execute deployment
+* Execute deployment
 
-Monitor system
+* Monitor system
 
-Verify functionality
+* Verify functionality
 
-Final review
+* Final review
 
 ### Labels (Color-coded)
 
-💻 Development (Blue)
+* 💻 Development (Blue)
 
-🎨 Design (Green)
+* 🎨 Design (Green)
 
-✅ Testing (Yellow)
+* ✅ Testing (Yellow)
 
-🔒 Security (Red)
+* 🔒 Security (Red)
 
 ### Conclusion
 
