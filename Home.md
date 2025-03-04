@@ -1,3 +1,3 @@
 # Tehtud tööd
 
-## ** [Waste Management System Project](https://github.com/lunarmagnoly/IT_organisatsiooni_juhtimine_ja_taristu/wiki/Waste-Management-System-Project)
+** [Waste Management System Project](https://github.com/lunarmagnoly/IT_organisatsiooni_juhtimine_ja_taristu/wiki/Waste-Management-System-Project)
