@@ -1,0 +1,1 @@
+The Traffic Light Management Project aims to enhance city traffic flow through advanced scheduling, adaptive signal control, and real-time data integration. This project will provide a comprehensive solution for urban traffic management.
