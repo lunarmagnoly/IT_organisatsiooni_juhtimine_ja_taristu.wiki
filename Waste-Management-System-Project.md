@@ -5,13 +5,13 @@
 The Waste Management System Project aims to develop a comprehensive and efficient system for managing waste collection schedules, displaying trash bin locations on a map, sending notifications for filled bins and issues, and collecting and analyzing usage data.
 
 ## Project Goals
-1. Develop a robust system for managing waste collection schedules.
+**1.** Develop a robust system for managing waste collection schedules.
 
-2. Implement a feature to display trash bin locations on an interactive map.
+**2.** Implement a feature to display trash bin locations on an interactive map.
 
-3. Create a notification system to alert users about filled bins and other issues.
+**3.** Create a notification system to alert users about filled bins and other issues.
 
-4. Collect and analyze data on system usage to improve efficiency.
+**4.** Collect and analyze data on system usage to improve efficiency.
 
 ## Features
 
