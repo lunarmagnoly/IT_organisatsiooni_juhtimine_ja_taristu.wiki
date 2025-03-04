@@ -13,7 +13,7 @@
     </tr>
   </thead>
   <tbody>
-    <tr style="background-color: #ffcccc;">
+    <tr style="background-color: #ff6666;">
       <td>1</td>
       <td>Incorrect API setup</td>
       <td>System cannot get traffic data</td>
@@ -22,7 +22,7 @@
       <td>15</td>
       <td>Additional API testing</td>
     </tr>
-    <tr style="background-color: #ffffcc;">
+    <tr style="background-color: #ffff99;">
       <td>2</td>
       <td>Sensor failure</td>
       <td>System cannot respond to traffic</td>
@@ -31,7 +31,7 @@
       <td>10</td>
       <td>Use backup sensors</td>
     </tr>
-    <tr style="background-color: #ff9999;">
+    <tr style="background-color: #ff6666;">
       <td>3</td>
       <td>Algorithm errors</td>
       <td>Incorrect signal switching</td>
@@ -40,7 +40,7 @@
       <td>20</td>
       <td>Stress testing algorithms</td>
     </tr>
-    <tr style="background-color: #ffcccc;">
+    <tr style="background-color: #ff6666;">
       <td>4</td>
       <td>Database connection issues</td>
       <td>Data cannot be stored/retrieved</td>
@@ -49,7 +49,7 @@
       <td>15</td>
       <td>Implement redundant connections</td>
     </tr>
-    <tr style="background-color: #ffffcc;">
+    <tr style="background-color: #ffff99;">
       <td>5</td>
       <td>Network latency</td>
       <td>Delayed traffic signal updates</td>
@@ -58,94 +58,94 @@
       <td>9</td>
       <td>Optimize network configuration</td>
     </tr>
-    <tr style="background-color: #ffffcc;">
+    <tr style="background-color: #ffff99;">
       <td>6</td>
       <td>Hardware malfunction</td>
       <td>System downtime</td>
-      <td>5</td>
-      <td>2</td>
-      <td>10</td>
+      <td>5</d>
+      <td>2</d>
+      <td>10</d>
       <td>Regular maintenance checks</td>
     </tr>
-    <tr style="background-color: #ffffcc;">
+    <tr style="background-color: #ffff99;">
       <td>7</td>
       <td>Security breaches</td>
       <td>Unauthorized access to system</td>
-      <td>5</td>
-      <td>2</td>
-      <td>10</td>
+      <td>5</d>
+      <td>2</d>
+      <td>10</d>
       <td>Implement robust security measures</td>
     </tr>
-    <tr style="background-color: #ffcccc;">
+    <tr style="background-color: #ffcc66;">
       <td>8</td>
       <td>Data inconsistency</td>
       <td>Inaccurate traffic information</td>
-      <td>3</td>
-      <td>4</td>
-      <td>12</td>
+      <td>3</d>
+      <td>4</d>
+      <td>12</d>
       <td>Implement data validation checks</td>
     </tr>
-    <tr style="background-color: #ff9999;">
+    <tr style="background-color: #ff6666;">
       <td>9</td>
       <td>Software bugs</td>
       <td>Unexpected system behavior</td>
-      <td>5</td>
-      <td>4</td>
-      <td>20</td>
+      <td>5</d>
+      <td>4</d>
+      <td>20</d>
       <td>Conduct comprehensive testing</td>
     </tr>
-    <tr style="background-color: #ffffcc;">
+    <tr style="background-color: #ffff99;">
       <td>10</td>
       <td>Incomplete data from sensors</td>
       <td>Inefficient traffic management</td>
-      <td>3</td>
-      <td>3</td>
-      <td>9</td>
+      <td>3</d>
+      <td>3</d>
+      <td>9</d>
       <td>Calibrate sensors regularly</td>
     </tr>
-    <tr style="background-color: #ffcccc;">
+    <tr style="background-color: #ff6666;">
       <td>11</td>
       <td>Integration issues</td>
       <td>Incompatibility between components</td>
-      <td>5</td>
-      <td>3</td>
-      <td>15</td>
+      <td>5</d>
+      <td>3</d>
+      <td>15</d>
       <td>Thorough integration testing</td>
     </tr>
-    <tr style="background-color: #ffffcc;">
+    <tr style="background-color: #ffff99;">
       <td>12</td>
       <td>Power outages</td>
       <td>System downtime</td>
-      <td>5</td>
-      <td>2</td>
-      <td>10</td>
+      <td>5</d>
+      <td>2</d>
+      <td>10</d>
       <td>Backup power supply</td>
     </tr>
-    <tr style="background-color: #ffffcc;">
+    <tr style="background-color: #ffff99;">
       <td>13</td>
       <td>Inadequate training</td>
       <td>Users unable to effectively use system</td>
-      <td>3</td>
-      <td>3</td>
-      <td>9</td>
+      <td>3</d>
+      <td>3</d>
+      <td>9</d>
       <td>Provide comprehensive training</td>
     </tr>
-    <tr style="background-color: #ffffcc;">
+    <tr style="background-color: #ffff99;">
       <td>14</td>
       <td>User interface issues</td>
       <td>Difficult to use system</td>
-      <td>3</td>
-      <td>3</td>
-      <td>9</td>
+      <td>3</d>
+      <td>3</d>
+      <td>9</d>
       <td>Conduct usability testing</td>
     </tr>
-    <tr style="background-color: #ffcccc;">
+    <tr style="background-color: #ff6666;">
       <td>15</td>
       <td>Scalability issues</td>
       <td>Unable to handle increased data load</td>
-      <td>5</td>
-      <td>3</td>
-      <td>15</td>
+      <td>5</d>
+      <td>3</d>
+      <td>15</d>
       <td>Design system for scalability</td>
     </tr>
   </tbody>
