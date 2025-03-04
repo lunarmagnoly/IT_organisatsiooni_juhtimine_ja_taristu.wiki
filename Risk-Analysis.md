@@ -1,5 +1,3 @@
-# Risk Analysis
-
 ## Potential Risks and Mitigation Strategies
 
 <table>
