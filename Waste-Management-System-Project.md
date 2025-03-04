@@ -43,17 +43,6 @@ The Waste Management System Project aims to develop a comprehensive and efficien
 <p><a href="https://trello.com/b/ZKfqfWb5/waste-management-system-project">Trello Board Link</a></p>
 
 <div align="center">
-  <h2>Labels</h2>
-</div>
-
-<ul>
-  <li>💻 Development (Blue)</li>
-  <li>🎨 Design (Green)</li>
-  <li>✅ Testing (Yellow)</li>
-  <li>🔒 Security (Red)</li>
-</ul>
-
-<div align="center">
   <h2>Conclusion</h2>
 </div>
 
