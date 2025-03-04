@@ -1,7 +1,7 @@
 # Waste Management System Project
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/82c3ee57-2ca0-427e-ac5c-595b60f56c07" alt="Description of the image" width="700" height="300">
+  <img src="https://github.com/user-attachments/assets/82c3ee57-2ca0-427e-ac5c-595b60f56c07" alt="Description of the image" width="1000" height="600">
 </div>
 
 ## Overview
